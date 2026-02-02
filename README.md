@@ -1,10 +1,10 @@
-#🔔 Real-Time Notification System – Angular & RxJS
+# 🔔 Real-Time Notification System – Angular & RxJS
 
 A real-time notification system built with Angular and RxJS that simulates server notifications arriving at random intervals. Users can pause and resume the notification stream while notifications are processed in sequence and displayed live in the UI.
 
 This project demonstrates reactive programming concepts and efficient handling of asynchronous event streams using RxJS operators.
 
-##🚀 Features
+## 🚀 Features
 
 1. Real-time notifications displayed automatically
 
@@ -22,7 +22,7 @@ This project demonstrates reactive programming concepts and efficient handling o
 
 8. Smooth UI updates
 
-##🧠 Concepts Demonstrated
+## 🧠 Concepts Demonstrated
 
 1. Reactive programming with RxJS
 
@@ -38,7 +38,7 @@ This project demonstrates reactive programming concepts and efficient handling o
 
 7. UI updates from async data
 
-##⚙️ RxJS Operators Used
+## ⚙️ RxJS Operators Used
 
 1. switchMap – Switch between paused and active streams
 
@@ -58,23 +58,23 @@ This project demonstrates reactive programming concepts and efficient handling o
 
 9. Subject – Notification event broadcasting
 
-##🖥️ UI Preview
+## 🖥️ UI Preview
 
-The interface includes:
+1. The interface includes:
 
-Live notification panel
+2. Live notification panel
 
-Notification counter
+3. Notification counter
 
-Pause/Resume controls
+4. Pause/Resume controls
 
-Scrollable notification list
+5. Scrollable notification list
 
-Status indicator
+6. Status indicator
 
-Smooth hover effects
+7. Smooth hover effects
 
-Ideal for dashboards, admin panels, or messaging systems.
+8. Ideal for dashboards, admin panels, or messaging systems.
 
 ##📂 Project Structure
 
@@ -108,21 +108,21 @@ Open in browser:
 
 http://localhost:4200
 
-💡 Future Improvements
+## 💡 Future Improvements
 
-Notification queue while paused
+1. Notification queue while paused
 
-Notification persistence
+2. Notification persistence
 
-WebSocket integration
+3. WebSocket integration
 
-Notification grouping
+4. Notification grouping
 
-Sound alerts
+5. Sound alerts
 
-Toast notifications
+6. Toast notifications
 
-Backend integration
+7. Backend integration
 
 ##🛠️ Tech Stack
 
